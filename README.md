@@ -5,6 +5,8 @@
 
 *Understands documents · analyzes business data · discovers hidden patterns · predicts outcomes · answers complex questions · executes multi-step workflows through AI agents.*
 
+GitHub: [MCP-IntelliSphere-AI-Autonomous-Enterprise-Intelligence-Decision-Platform](https://github.com/Vaibhavsable451/MCP-IntelliSphere-AI-Autonomous-Enterprise-Intelligence-Decision-Platform)
+
 ![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/UI-Streamlit-FF4B4B?logo=streamlit&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/API-FastAPI-009688?logo=fastapi&logoColor=white)
